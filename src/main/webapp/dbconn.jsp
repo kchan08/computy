@@ -7,7 +7,7 @@
 
     String url = "jdbc:mysql://localhost:3306/computercommunity?serverTimezone=Asia/Seoul&useUnicode=true&characterEncoding=utf8"; 
     String db_id = "root";  
-    String db_pw = "1234"; 
+    String db_pw = "YOUR_DB_PASSWORD"; 
 
     try {
         Class.forName(driver);
